@@ -2,6 +2,8 @@
 
 > 每日 100 分签到（Buddy 加油站）+ 派猫猫旅行自动闭环：猫猫回来自动接回领奖，额度允许时再次派出多领积分。
 > 本仓库是这两个 Skill 的官方开源发布渠道，**不再依赖 SkillHub**，可直接从 GitHub 获取与更新。
+>
+> skills.sh 专门站主页：<https://www.skills.sh/ai-yukin/workbuddy-points>
 
 ## 两个 Skill 怎么选
 
