@@ -12,6 +12,13 @@
 
 两者互不冲突，也可以只装其中一个。
 
+## 一键下载（免 git）
+
+- **本机助手 v2.0.0**：[下载 workbuddy-points-local-2.0.0.zip](https://github.com/ai-yukin/workbuddy-points/releases/download/local-v2.0.0/workbuddy-points-local-2.0.0.zip)
+- **云助手 v1.3.7**：[下载 workbuddy-points-cloud-1.3.7.zip](https://github.com/ai-yukin/workbuddy-points/releases/download/cloud-v1.3.7/workbuddy-points-cloud-1.3.7.zip)
+
+解压后里面就是带 `SKILL.md` 的完整文件夹，放进 `C:\Users\<你的用户名>\.workbuddy\skills\<同名子目录>\` 即可（注意目录名与 `SKILL.md` 里的 `name` 保持一致，如 `workbuddy-points-local`）。
+
 ## 安装方法
 
 ### 方式一：WorkBuddy 直接安装（推荐）
